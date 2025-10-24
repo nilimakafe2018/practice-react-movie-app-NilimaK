@@ -1,16 +1,12 @@
 import { useState } from 'react'
-import './App.css'
+import MovieSelector from "./MovieSelector";
 
 function App() {
-  const [count, setCount] = useState(0)
 
   return (
-    <>
-    <p>Hello everyone</p>
-    
-      
-    </>
+    <div> 
+      <MovieSelector />
+    </div>   
   )
 }
-
-export default App
+export default App;
